@@ -1,0 +1,93 @@
+
+
+*{
+    margin:0;
+    padding: 0;
+    /* box-sizing: content-box; default by browser */
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+
+     min-height: 100vh;   /*Element must be at least as tall as the entire screen height. */
+     background: linear-gradient( 135deg, #667eea 0% , #764ba2 100%) ;
+
+     display: flex;    /* Items appear in a row by default ,Can align left, right, center, or space evenly */
+     justify-content: center;  /* horizontally center */
+     align-items: center; /* Vertically center*/
+}
+
+.container{
+    background-color: white;
+    padding: 2rem; /* 32px */
+    border-radius: 1rem ;
+
+    width:  80%;
+    min-width: 400px;
+    
+}
+h1{
+    text-align: center;
+    color: #333;
+    margin-bottom: 2rem;
+}
+.input-section{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+
+}
+
+input {
+
+    flex: 1;
+    padding: 1rem;
+    border: 2px solid  #ddd;
+    border-radius: 0.5rem;
+    font-size:  1rem ;
+
+    outline:  none;
+    transition : border-color 0.3s ease ;
+}
+
+input:focus {
+    border-color  : #667eea;
+}
+
+button {
+    padding: 1rem 1.5rem ;
+    background-color: #667eea ;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+}
+
+button:hover {
+    background-color: rgb(115, 238, 115) ;
+}
+
+.qr-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem  ;
+     
+}
+
+#qrcode {
+
+    padding: 1rem;
+    background: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 10px rgba(0, 0,0, 0.1);
+}
+
+#dowload-button {
+    width: 100%;
+    margin-top: 1rem;
+}
